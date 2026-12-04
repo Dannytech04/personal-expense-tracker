@@ -47,3 +47,5 @@ Everyday expenses often go untracked when individuals rely on memory or desktop 
 ## 7. Known Limitations & Future Improvements
 - **Limitations:** Stores data locally on a single device; currency switcher changes the display symbol rather than converting historical amounts via live exchange rates.
 - **Future Improvements:** Add CSV/PDF report exports, keyword search on the Transactions screen, and recurring bill reminders.
+
+**[Download Android APK (v1.0.0)](https://github.com/Dannytech04/personal-expense-tracker/releases/latest)**
